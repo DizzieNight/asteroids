@@ -21,6 +21,7 @@
        packages = with pkgs; [
         uv
         python3
+        jq
        ];
        shellHook = ''
             exec ${pkgs.zsh}/bin/zsh
